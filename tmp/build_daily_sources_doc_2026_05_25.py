@@ -6,7 +6,7 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
 
-OUT = "outputs/2026-05-25_财经资讯渠道核查版.docx"
+OUT = "outputs/2026-05-25/2026-05-25_财经资讯渠道核查版.docx"
 
 SOURCES = [
     {

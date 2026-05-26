@@ -5,7 +5,7 @@ import zipfile
 from pathlib import Path
 
 
-XLSX = Path("outputs/2026-05-24_TREE日报热点监测表_入表草稿.xlsx")
+XLSX = Path("outputs/2026-05-24/2026-05-24_TREE日报热点监测表_入表草稿.xlsx")
 SHEET = "xl/worksheets/sheet1.xml"
 
 

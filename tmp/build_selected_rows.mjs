@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import { SpreadsheetFile, Workbook } from "@oai/artifact-tool";
 
-const outputDir = "outputs";
+const outputDir = "outputs/2026-05-24";
 const outputPath = `${outputDir}/2026-05-24_TREE日报热点监测表_入表草稿.xlsx`;
 
 const rows = [

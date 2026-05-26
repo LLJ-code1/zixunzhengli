@@ -7,7 +7,7 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
 
-OUT = "outputs/2026-05-24_财经资讯渠道核查版.docx"
+OUT = "outputs/2026-05-24/2026-05-24_财经资讯渠道核查版.docx"
 
 
 def set_cell_shading(cell, fill):
